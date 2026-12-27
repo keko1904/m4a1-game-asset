@@ -1,0 +1,7 @@
+*.blend1
+*.blend2
+*.log
+__pycache__/
+.claude/
+m4a1/output/draft/
+m4a1/output_alt_2k/
